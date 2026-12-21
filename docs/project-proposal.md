@@ -18,22 +18,26 @@
 Colleges need to record attendance for many students across courses, sections and class sessions. Manual registers or separate spreadsheets can make it difficult to maintain consistent records, calculate current attendance accurately and identify students below the required threshold.
 
 Common pain points include:
-- Time-consuming manual attendance calculations.
-- Duplicate or missing entries that can make records inaccurate.
-- Students not knowing their current attendance standing.
-- Time-consuming identification of defaulters.
-- Repeated manual work to prepare course-wise reports.
-- Inconsistent treatment of late attendance.
+
+1. Time-consuming: Manual attendance management takes extra time.
+2. Calculation Errors: Manually calculating attendance percentages can lead to mistakes.
+3. Duplicate Entries: The same attendance may be recorded more than once.
+4. Missing Records: Some students' attendance may not be recorded properly.
+5. No Attendance Tracking: Students cannot easily check their current attendance percentage.
 
 AttendX addresses these issues by providing a centralised application to record session-wise attendance, apply a configurable policy, calculate attendance percentages and identify students below the configured threshold.
 
 ## 2. Project Description
 
-AttendX is a Java-based College Attendance Management System. It allows users to manage students, courses and sections, create class sessions, and record each student's attendance as **Present**, **Absent** or **Late**.
+AttendX is a Java-based College Attendance Management System. It helps faculty manage student attendance easily.
 
-The system calculates attendance percentages for each student in a course. Late attendance can be counted as full or partial attendance according to a configurable policy. The default defaulter threshold is 75%, and the threshold can be configured.
+Faculty can add students, courses and sections. They can mark attendance as Present, Absent or Late for every class.
 
-The application prevents a student from receiving more than one attendance record for the same session. It lists students below the configured threshold and exports course-wise attendance reports to CSV. Records are persisted in files and loaded when the application restarts.
+The system automatically calculates attendance percentages and identifies students who have less than 75% attendance. It also prevents duplicate attendance entries and generates attendance reports.
+
+All attendance details are saved in files, so they are not lost when the application is closed.
+
+The main purpose of AttendX is to save time, reduce manual work and make attendance management easier.
 
 ### Main Features
 
