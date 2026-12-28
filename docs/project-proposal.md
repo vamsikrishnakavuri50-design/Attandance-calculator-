@@ -183,17 +183,18 @@ The console UI handles menus, input and display. Application services coordinate
 | StudentService | CourseService | SessionService      |
 | AttendanceService | AttendanceCalculator | ReportService
 | Coordinates workflows and applies business rules     |
-+---------------------------+--------------------------+
-                            | uses
-                            v
++----------------------+-------------------------------+
+                       | uses domain objects/policies
+                       v
 +------------------------------------------------------+
 | Domain Model and Policy                              |
 | Person (abstract) -> Student, Faculty                |
 | Course, Section, ClassSession, AttendanceRecord      |
 | AttendanceStatus (enum), AttendancePolicy (interface)|
-+---------------------------+--------------------------+
-                            | services depend on contracts
-                            v
++------------------------------------------------------+
+
+Application services also depend on repository contracts:
+
 +------------------------------------------------------+
 | Repository Interfaces                                |
 | StudentRepository | CourseRepository                 |
