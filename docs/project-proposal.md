@@ -1,4 +1,4 @@
-# AttendX — College Attendance Management System
+ # AttendX — College Attendance Management System
 
 ## Project Information
 
